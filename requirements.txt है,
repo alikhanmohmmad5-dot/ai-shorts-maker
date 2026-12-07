@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+faster-whisper>=1.1
+fastembed>=0.4
+opencv-python-headless>=4.9,<5
+numpy>=1.26
+yt-dlp[default]
+deep-translator>=1.11
